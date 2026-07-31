@@ -1,0 +1,1178 @@
+/* =====================================
+   ELORA TECH ABOUT PAGE
+   Premium AI Company Design
+===================================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+
+}
+
+
+/* =====================================
+   GLOBAL
+===================================== */
+
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+h1,h2,h3{
+
+    font-weight:700;
+
+}
+
+
+h2{
+
+    font-size:45px;
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+
+p{
+
+    color:#b8c7db;
+    line-height:1.8;
+    font-size:17px;
+
+}
+
+
+
+/* =====================================
+   PARTICLES BACKGROUND
+===================================== */
+
+
+#particles-js{
+
+    position:fixed;
+    inset:0;
+    z-index:-3;
+
+}
+
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+
+/* =====================================
+   ELORA PREMIUM HEADER
+===================================== */
+
+
+header{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    z-index:1000;
+
+    padding:20px 0;
+
+    transition:.4s;
+
+}
+
+
+
+/* Glass navigation bar */
+
+.navbar{
+
+    width:90%;
+    max-width:1300px;
+
+    margin:auto;
+
+    height:75px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+
+    padding:0 35px;
+
+
+    background:
+
+    rgba(255,255,255,0.06);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.12);
+
+
+    backdrop-filter:
+
+    blur(25px);
+
+
+    border-radius:30px;
+
+
+    box-shadow:
+
+    0 10px 40px rgba(0,0,0,.35);
+
+
+}
+
+
+
+/* Logo */
+
+
+.logo{
+
+    font-size:36px;
+
+    font-weight:800;
+
+    letter-spacing:8px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #ffffff,
+        #38bdf8,
+        #00c6ff
+    );
+
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+
+    position:relative;
+
+}
+
+
+
+.logo::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    background:#00c6ff;
+
+    border-radius:50%;
+
+
+    right:-15px;
+
+    top:10px;
+
+
+    box-shadow:
+
+    0 0 20px #00c6ff;
+
+
+}
+
+
+
+/* Navigation links */
+
+
+.nav-links{
+
+    display:flex;
+
+    gap:45px;
+
+    list-style:none;
+
+}
+
+
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+
+}
+
+
+
+/* Hover glow */
+
+
+.nav-links a::before{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-10px;
+
+    left:50%;
+
+    width:0;
+
+    height:2px;
+
+
+    background:#00c6ff;
+
+
+    transition:.3s;
+
+
+    transform:translateX(-50%);
+
+
+}
+
+
+.nav-links a:hover::before,
+.nav-links .active::before{
+
+
+    width:100%;
+
+}
+
+
+
+.nav-links a:hover,
+.nav-links .active{
+
+    color:#ffffff;
+
+
+    text-shadow:
+
+    0 0 15px #00c6ff;
+
+}
+
+
+
+/* Join Button */
+
+
+.join-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+
+    padding:
+
+    13px 32px;
+
+
+    border-radius:50px;
+
+
+    text-decoration:none;
+
+
+    color:#00111f;
+
+
+    font-weight:700;
+
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #00c6ff,
+    #38bdf8
+    );
+
+
+    box-shadow:
+
+    0 0 25px rgba(0,198,255,.5);
+
+
+    transition:.4s;
+
+}
+
+
+
+.join-btn:hover{
+
+    transform:
+
+    translateY(-4px)
+    scale(1.05);
+
+
+    box-shadow:
+
+    0 0 50px rgba(0,198,255,.8);
+
+}
+
+
+
+/* Moving shine effect */
+
+.join-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+
+    width:70%;
+
+    height:100%;
+
+
+    background:
+
+    linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,.7),
+    transparent
+    );
+
+
+    transition:.6s;
+
+}
+
+
+.join-btn:hover::before{
+
+    left:130%;
+
+}
+
+
+
+/* Header on scroll */
+
+header.scrolled{
+
+    padding:10px 0;
+
+}
+
+
+header.scrolled .navbar{
+
+    background:
+
+    rgba(2,6,23,.85);
+
+}
+
+
+
+
+
+
+/* MOBILE HEADER */
+
+@media(max-width:900px){
+
+
+.nav-links{
+
+    display:none;
+
+}
+
+
+.navbar{
+
+    padding:0 20px;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+
+}
+
+
+.join-btn{
+
+    padding:10px 20px;
+
+}
+
+
+}
+/* =====================================
+   GLOBE
+===================================== */
+
+
+#globe{
+
+    position:absolute;
+    right:-120px;
+    top:50px;
+
+    width:700px;
+    height:700px;
+
+    z-index:-1;
+
+    opacity:.9;
+
+}
+
+
+
+/* =====================================
+   HERO
+===================================== */
+
+
+.page-hero{
+
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+.page-hero::before{
+
+    content:"";
+    position:absolute;
+    inset:-100px;
+
+    background:
+
+    /* Aurora lights */
+    radial-gradient(
+        circle at 15% 30%,
+        rgba(0,198,255,.35),
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at 85% 20%,
+        rgba(82, 85, 252, 0.35),
+        transparent 40%
+    ),
+
+    radial-gradient(
+        circle at 50% 90%,
+        rgba(14,165,233,.25),
+        transparent 45%
+    ),
+
+    linear-gradient(
+        135deg,
+        #020617,
+        #071426,
+        #020617
+    );
+
+    animation:
+    auroraMove 12s ease-in-out infinite alternate;
+
+    z-index:-5;
+
+
+
+}
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(
+    circle,
+    rgba(56,189,248,.8) 1px,
+    transparent 2px
+    );
+
+
+    background-size:
+    120px 120px;
+
+
+    opacity:.25;
+
+
+    animation:
+    starsMove 40s linear infinite;
+
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+.page-hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+
+    background-image:
+
+    linear-gradient(
+    rgba(56,189,248,.08) 1px,
+    transparent 1px
+    ),
+
+    linear-gradient(
+    90deg,
+    rgba(56,189,248,.08) 1px,
+    transparent 1px
+    );
+
+
+    background-size:
+    70px 70px;
+
+
+    mask-image:
+    radial-gradient(
+    circle,
+    black,
+    transparent 75%
+    );
+
+
+    animation:gridFlow 20s linear infinite;
+
+
+    z-index:-4;
+
+}
+.page-hero .container{
+
+    max-width:800px;
+
+}
+
+
+
+.page-hero h1{
+
+    font-size:75px;
+
+    line-height:1.1;
+
+    background:
+    linear-gradient(
+    90deg,
+    white,
+    #38bdf8
+    );
+
+    -webkit-background-clip:text;
+    color:transparent;
+
+}
+
+
+
+.page-hero p{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    max-width:650px;
+
+}
+
+
+@keyframes auroraMove{
+
+0%{
+
+transform:
+translate(-40px,-20px)
+scale(1);
+
+}
+
+
+50%{
+
+transform:
+translate(40px,30px)
+scale(1.1);
+
+}
+
+
+100%{
+
+transform:
+translate(-20px,50px)
+scale(1);
+
+}
+
+}
+
+
+
+@keyframes gridFlow{
+
+from{
+
+transform:
+translateY(0);
+
+}
+
+to{
+
+transform:
+translateY(70px);
+
+}
+
+}
+
+
+
+@keyframes starsMove{
+
+from{
+
+background-position:
+0 0;
+
+}
+
+to{
+
+background-position:
+500px 800px;
+
+}
+
+}
+/* =====================================
+   ABOUT STORY
+===================================== */
+
+
+.about-story{
+
+    padding:120px 0;
+
+}
+
+
+
+.two-column{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+
+.about-story h2{
+
+    text-align:left;
+
+}
+
+
+.about-story p{
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Globe card */
+
+
+.image-card{
+
+    height:420px;
+
+    border-radius:40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+
+    box-shadow:
+    0 0 80px rgba(0,198,255,.15);
+
+}
+
+
+
+.image-card i{
+
+    font-size:150px;
+
+    color:#00c6ff;
+
+    filter:
+    drop-shadow(
+    0 0 40px #00c6ff
+    );
+
+}
+
+
+
+/* =====================================
+   MISSION CARDS
+===================================== */
+
+
+.mission{
+
+    padding:100px 0;
+
+}
+
+
+
+.mission-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.glass-card{
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:
+    1px solid rgba(255,255,255,.1);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+
+}
+
+
+
+.glass-card:hover{
+
+    transform:translateY(-15px);
+
+    border-color:#00c6ff;
+
+    box-shadow:
+    0 0 40px rgba(0,198,255,.2);
+
+}
+
+
+
+.glass-card i{
+
+    font-size:45px;
+
+    color:#00c6ff;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* =====================================
+   TIMELINE
+===================================== */
+
+
+.timeline{
+
+    padding:120px 0;
+
+}
+
+
+
+.timeline-wrapper{
+
+    position:relative;
+
+}
+
+
+.timeline-wrapper::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    width:3px;
+
+    height:100%;
+
+    background:#00c6ff;
+
+}
+
+
+
+.timeline-item{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:60px 0;
+
+}
+
+
+
+.circle{
+
+    width:25px;
+    height:25px;
+
+    background:#00c6ff;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 30px #00c6ff;
+
+}
+
+
+
+.content{
+
+    width:300px;
+
+    margin-left:40px;
+
+}
+
+
+
+/* =====================================
+   CORE VALUES
+===================================== */
+
+
+.core-values{
+
+    padding:100px 0;
+
+}
+
+
+
+.values-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(5,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.value{
+
+    padding:35px 20px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border-radius:25px;
+
+    transition:.3s;
+
+}
+
+
+.value:hover{
+
+    transform:translateY(-10px);
+
+    background:
+    rgba(0,198,255,.12);
+
+}
+
+
+.value:first-letter{
+
+    font-size:50px;
+
+}
+
+
+
+/* =====================================
+   CTA
+===================================== */
+
+
+.cta{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+    background:
+
+    radial-gradient(
+    circle,
+    rgba(0,198,255,.2),
+    transparent 60%
+    );
+
+}
+
+
+
+.primary-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:18px 45px;
+
+    background:#00c6ff;
+
+    color:#00111f;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+}
+
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+
+footer{
+
+    padding:60px 20px;
+
+    text-align:center;
+
+    background:#01030a;
+
+}
+
+
+.socials{
+
+    margin:30px;
+
+}
+
+
+.socials a{
+
+    color:white;
+
+    font-size:25px;
+
+    margin:15px;
+
+    transition:.3s;
+
+}
+
+
+.socials a:hover{
+
+    color:#00c6ff;
+
+}
+
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+
+@media(max-width:900px){
+
+
+.nav-links{
+
+display:none;
+
+}
+
+
+.page-hero h1{
+
+font-size:45px;
+
+}
+
+
+.two-column{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.mission-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.values-grid{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+
+
+#globe{
+
+opacity:.3;
+
+right:-250px;
+
+}
+
+
+
+}
+
